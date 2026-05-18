@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+
+    </data>
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/mar_standard"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        app:strokeColor="@color/button_primary"
+        app:strokeWidth="@dimen/_1sdp"
+        app:cardCornerRadius="@dimen/corner_standard">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/pad_medium"
+            android:paddingBottom="@dimen/pad_medium"
+            android:paddingStart="@dimen/pad_med_large"
+            android:paddingEnd="@dimen/pad_med_large"
+            android:layout_gravity="center">
+            <TextView
+                android:id="@+id/tv_answer"
+                android:layout_toStartOf="@id/ic_checked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/dmsans_regular"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/quantum_black_100"
+                tools:text="Sangat mudah"/>
+            <ImageView
+                android:id="@+id/ic_checked"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/ic_checked"
+                android:visibility="gone"/>
+        </RelativeLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+</layout>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ui.survey.SurveyFillingActivity"
+        android:background="@color/white">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/container_critics_suggest"
+                android:layout_above="@id/container_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone">
+                <LinearLayout
+                    android:layout_above="@id/container_bottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/pad_large"
+                    android:paddingStart="@dimen/pad_medium"
+                    android:paddingEnd="@dimen/pad_medium"
+                    android:paddingBottom="@dimen/pad_medium"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textColor="@color/quantum_black_100"
+                        android:textSize="@dimen/text_large"
+                        android:text="Selanjutnya,"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_large"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textColor="@color/quantum_black_100"
+                        android:textSize="@dimen/text_normal"
+                        android:text="Mohon saudara dapat memberikan kritik/saran-saran perbaikan, agar aplikasi e-lingk dapat meningkatkan kualitas pelayanannya. Terima kasih"/>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_med_large"
+                        android:theme="@style/Theme.MaterialComponents.Light"
+                        android:minHeight="@dimen/_328sdp"
+                        app:strokeWidth="@dimen/_1sdp"
+                        app:strokeColor="#E9EBEC"
+                        app:cardElevation="0dp">
+                        <EditText
+                            android:id="@+id/et_critics_suggest"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="@dimen/mar_medium"
+                            android:background="@color/transparent"
+                            android:hint="@string/hint_critics_suggest"/>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <RelativeLayout
+                android:id="@+id/container_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_medium"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btn_next"
+                    android:layout_width="@dimen/_156sdp"
+                    android:layout_height="51dp"
+                    android:layout_alignParentEnd="true"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    app:cardBackgroundColor="@color/button_primary"
+                    app:cardCornerRadius="@dimen/corner_standard">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/white"
+                        android:text="@string/button_next"/>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btn_done"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    app:cardBackgroundColor="@color/button_primary"
+                    android:visibility="gone">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/white"
+                        android:text="@string/btn_done"/>
+                </com.google.android.material.card.MaterialCardView>
+
+            </RelativeLayout>
+        </RelativeLayout>
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"/>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

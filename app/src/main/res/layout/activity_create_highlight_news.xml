@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ui.highlight.CreateHighlightNewsActivity">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".ui.information.CreateInformationActivity">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btShare"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_primary"
+                android:layout_alignParentBottom="true"
+                android:layout_margin="@dimen/mar_medium"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:cardBackgroundColor="@color/button_primary"
+                app:cardCornerRadius="@dimen/corner_medium">
+                <TextView
+                    android:id="@+id/lbl_share"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:textColor="@color/white"
+                    android:text="@string/lbl_share"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <ScrollView
+                android:layout_above="@id/btShare"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true">
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/lblAttachment"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingTop="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:text="@string/lampirkan_gambar"
+                        android:textColor="@color/hitam"
+                        android:textSize="@dimen/text_standard" />
+
+                    <RelativeLayout
+                        android:id="@+id/container_attachment"
+                        android:layout_below="@id/lblAttachment"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_150sdp"
+                        android:layout_marginStart="@dimen/mar_medium"
+                        android:layout_marginEnd="@dimen/mar_medium"
+                        android:layout_marginBottom="@dimen/mar_medium">
+                        <ImageView
+                            android:id="@+id/image"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_150sdp"
+                            android:src="@drawable/placeholder_img"
+                            />
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/hitam"
+                            android:alpha="0.6"/>
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/btChooseImg"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:paddingStart="@dimen/pad_medium"
+                            android:paddingEnd="@dimen/pad_medium"
+                            android:paddingTop="@dimen/pad_extra_small"
+                            android:paddingBottom="@dimen/pad_extra_small"
+                            android:background="@drawable/bg_transparent_border_white"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/text_small"
+                            android:text="@string/pilih_gambar"/>
+                    </RelativeLayout>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/lbl_link"
+                        android:layout_below="@id/container_attachment"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingTop="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:text="Tautan Info"
+                        android:textColor="@color/hitam"
+                        android:textSize="@dimen/text_standard" />
+
+                    <EditText
+                        android:id="@+id/et_link"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/lbl_link"
+                        android:layout_marginStart="@dimen/mar_medium"
+                        android:layout_marginEnd="@dimen/mar_medium"
+                        android:hint="@string/hint_tautan_info"
+                        android:textSize="@dimen/text_standard"/>
+
+                </RelativeLayout>
+            </ScrollView>
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:visibility="gone"/>
+
+        </RelativeLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

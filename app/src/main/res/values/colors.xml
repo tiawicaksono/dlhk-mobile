@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3C8529</color>
+    <color name="colorPrimaryDark">#5a9216</color>
+    <color name="colorAccent">#009688</color>
+    <color name="colorMenuPengaduan">#7DAF42</color>
+    <color name="colorMenuMonitoring">#f48fb1</color>
+    <color name="colorMenuInfo">#ffcc80</color>
+    <color name="colorMenuHubungiKami">#1e88e5</color>
+    <color name="colorMenuTentangKami">#7f0000</color>
+    <color name="colorMenuGaleri">#e57373</color>
+    <color name="button_primary">#3C8529</color>
+    <color name="button_primary_pressed">#5a9216</color>
+    <color name="hitam">#000000</color>
+    <color name="white">#ffffff</color>
+    <color name="hint_text">#696A6F</color>
+    <color name="hint_putih">#97FFFFFF</color>
+    <color name="hint_putih2">#97FFFFFF</color>
+    <color name="merah">#FF5722</color>
+    <color name="tombol_biru">#03A9F4</color>
+    <color name="transparent">#00FFFFFF</color>
+    <color name="link">#2196F3</color>
+    <color name="dark">#06335A</color>
+    <color name="line">#F1F2F3</color>
+    <color name="tab">#FFC107</color>
+    <color name="new_complaint">#E7AE09</color>
+    <color name="doing_complaint">#281F8E</color>
+    <color name="done_complaint">#4AC112</color>
+    <color name="bg_main">#F1F2F3</color>
+    <color name="bg_toolbar">#3C8529</color>
+    <color name="nav_active">#3C8529</color>
+    <color name="nav_inactive">#707070</color>
+    <color name="dark_900">#242424</color>
+    <color name="dark_100">#B8B8B8</color>
+    <color name="dark_300">#707070</color>
+    <color name="dark_500">#525252</color>
+    <color name="grey_light_500">#FAFAFA</color>
+    <color name="grey_light_900">#F1F2F3</color>
+
+    <color name="button_red">#DE3F40</color>
+
+    <color name="reported">#7B61FF</color>
+    <color name="doing">#DF6C2C</color>
+    <color name="done">#3C8529</color>
+    <color name="rejected">#F44336</color>
+
+    <color name="taman_aktif">#DED9F8</color>
+    <color name="taman_pasif_vasum">#E6A47F</color>
+    <color name="taman_pasif_median">#9DFB84</color>
+    <color name="taman_pasif_bahu">#C5C8C5</color>
+    <color name="taman_pasif_pedestrian">#FDF07A</color>
+
+</resources>

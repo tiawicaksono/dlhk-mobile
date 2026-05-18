@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.information.CreateInformationActivity">
+
+    <Button
+        android:id="@+id/btShare"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_primary"
+        android:layout_alignParentBottom="true"
+        android:background="@color/quantum_googblue"
+        android:textAllCaps="false"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:text="@string/lbl_share"
+        />
+
+    <ScrollView
+        android:layout_above="@id/btShare"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <dlhk.go.idn.helpers.MediumText
+                android:id="@+id/lblTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="@string/lbl_title"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lblTitle"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:hint="@string/hint_information_title"
+                android:textSize="@dimen/text_standard"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:id="@+id/lblDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/etTitle"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="@string/lbl_description"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/lblDescription"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:hint="@string/hint_info_description"
+                android:textSize="@dimen/text_standard"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:id="@+id/lblAttachment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/etDescription"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="@string/lampirkan_gambar"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <RelativeLayout
+                android:layout_below="@id/lblAttachment"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_150sdp"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:layout_marginBottom="@dimen/mar_medium">
+                <ImageView
+                    android:id="@+id/image"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_150sdp"
+                    android:src="@drawable/placeholder_img"
+                    />
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/hitam"
+                    android:alpha="0.6"/>
+                <dlhk.go.idn.helpers.MediumText
+                    android:id="@+id/btChooseImg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:paddingStart="@dimen/pad_medium"
+                    android:paddingEnd="@dimen/pad_medium"
+                    android:paddingTop="@dimen/pad_extra_small"
+                    android:paddingBottom="@dimen/pad_extra_small"
+                    android:background="@drawable/bg_transparent_border_white"
+                    android:gravity="center"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_small"
+                    android:text="@string/pilih_gambar"/>
+            </RelativeLayout>
+
+        </RelativeLayout>
+    </ScrollView>
+
+    <include layout="@layout/progress_bar"/>
+
+</RelativeLayout>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+
+    </data>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:foreground="?android:attr/selectableItemBackground">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/flag_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:layout_marginStart="@dimen/mar_medium"
+                app:cardElevation="0dp"
+                app:cardCornerRadius="@dimen/corner_medium"
+                app:cardBackgroundColor="#FBD398">
+                <dlhk.go.idn.helpers.MediumText
+                    android:id="@+id/tv_type"
+                    android:layout_toStartOf="@+id/bt_option"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/pad_very_small"
+                    android:paddingBottom="@dimen/pad_very_small"
+                    android:paddingStart="@dimen/pad_med_large"
+                    android:paddingEnd="@dimen/pad_med_large"
+                    android:textSize="@dimen/text_very_small"
+                    android:textColor="@color/dark"
+                    tools:text="Taman Aktif"/>
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:id="@+id/bt_option"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:layout_marginEnd="@dimen/mar_standard"
+                android:src="@drawable/ic_more_vert"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:id="@+id/tv_name"
+                android:layout_below="@id/flag_type"
+                android:layout_toStartOf="@+id/bt_option"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/dark"
+                tools:text="Taman Alun alun"/>
+
+            <dlhk.go.idn.helpers.RegularText
+                android:id="@+id/tv_address"
+                android:layout_toStartOf="@id/bt_option"
+                android:layout_below="@id/tv_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:textSize="@dimen/text_standard"
+                tools:text="Pengguna Umum"/>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

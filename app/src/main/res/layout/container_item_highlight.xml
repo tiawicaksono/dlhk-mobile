@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+
+    </data>
+    <LinearLayout
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/mar_med_large_2"
+            android:paddingTop="@dimen/pad_med_large"
+            android:paddingStart="@dimen/pad_med_large"
+            android:paddingEnd="@dimen/pad_med_large"
+            android:fontFamily="@font/dmsans_bold"
+            android:textColor="@color/dark_900"
+            android:textSize="@dimen/text_medium"
+            android:text="@string/lbl_regarding_sidoarjo"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <ru.tinkoff.scrollingpagerindicator.ScrollingPagerIndicator
+            android:id="@+id/indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/mar_med_large_2"
+            android:layout_marginBottom="@dimen/mar_extra_large"
+            android:layout_marginStart="@dimen/mar_med_large"
+            android:layout_marginEnd="@dimen/mar_med_large"
+            android:layout_gravity="center"
+            app:spi_dotColor="@color/grey_light_900"
+            app:spi_dotSelectedColor="@color/button_primary"
+            app:spi_dotSize="8dp"/>
+
+    </LinearLayout>
+
+</layout>

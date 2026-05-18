@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable
+            name="vm"
+            type="dlhk.go.idn.ui.admin.vm.ComplainDetailForAdminViewModel" />
+        <variable name="activity" type="dlhk.go.idn.ui.admin.ComplaintDetailForAdminActivity"/>
+    </data>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/llFooter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:id="@+id/llRejected"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tvMessageRejected"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_primary"
+                        android:gravity="center"
+                        android:background="@color/quantum_googred"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/white"
+                        android:text="@string/complaint_rejected" />
+                    <dlhk.go.idn.helpers.SemiBoldText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/pad_standard"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/hitam"
+                        android:text="@string/lbl_note"/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/rejectedNote"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_standard"
+                        android:paddingEnd="@dimen/pad_standard"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        tools:text="What is Lorem Ipsum? Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book." />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/llDoneOrProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tvMessageFinished"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_primary"
+                        android:gravity="center"
+                        android:background="@color/quantum_googgreen"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/white"
+                        android:text="@string/message_complaint_have_been_finished" />
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/btDetailDone"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_primary"
+                        android:gravity="center"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark"
+                        android:text="@string/lbl_lihat_detail" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/llAction"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+                    <Button
+                        android:id="@+id/buttonReject"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:textAllCaps="false"
+                        android:text="@string/button_reject"
+                        android:onClick="@{() -> activity.actionReject()}"/>
+
+                    <Button
+                        android:id="@+id/buttonAccept"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/button_primary"
+                        android:textAllCaps="false"
+                        android:text="@string/button_accept"
+                        tools:targetApi="lollipop"
+                        android:onClick="@{() -> activity.actionAccept()}"/>
+                </LinearLayout>
+
+            </RelativeLayout>
+
+
+
+            <ScrollView
+                android:layout_above="@id/llFooter"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/white"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:id="@+id/imageView"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_200sdp"
+                        android:onClick="@{() -> activity.openMedia()}"/>
+
+                    <dlhk.go.idn.helpers.BoldText
+                        android:id="@+id/tiket"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark"
+                        android:text="@{vm.dataPengaduan.id}"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:paddingBottom="@dimen/_10sdp"
+                        android:textSize="@dimen/text_standard"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:orientation="horizontal">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblLokasi"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/lokasi"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvLokasi"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            android:text="@{vm.location}"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblTanggalPengaduan"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/tanggal_pengaduan"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvTanggalPengaduan"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            android:text="@{vm.complaintDate}"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblNamaPengadu"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/nama_pengadu"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvNamaPengadu"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            android:text="@{vm.complainerName}"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblHp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/no_telepon"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvHp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            android:text="@{vm.dataPengaduan.user.no_telepon}"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblNIK"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/nik"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvNIk"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            android:text="@{vm.dataPengaduan.user.nik}"/>
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"
+                        android:visibility="gone"/>
+
+                    <LinearLayout
+                        android:id="@+id/llDikerjakanOleh"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblDikerjakanOleh"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/dikerjakan_oleh"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvDikerjakanOleh"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"/>
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/dividerDikerjakanOleh"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"
+                        android:visibility="gone"/>
+
+                    <LinearLayout
+                        android:id="@+id/llSampaiTanggal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblDeadline"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/sampai_tanggal"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvDeadline"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"/>
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/dividerDeadLine"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/line"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/lblKeterangan"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/keterangan"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tvKeterangan"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="2"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            android:text="@{vm.dataPengaduan.pengaduan}"/>
+                    </LinearLayout>
+
+                    <!--View Return from admin division-->
+                    <LinearLayout
+                        android:id="@+id/llActivityStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_super_large"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_2sdp"
+                            android:background="@color/line"/>
+                        <dlhk.go.idn.helpers.MediumText
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="@dimen/pad_medium"
+                            android:textColor="@color/dark"
+                            android:text="@string/lbl_activity_status"
+                            />
+
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/tvActivityStatusNote"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="@dimen/pad_medium"
+                            android:textColor="@color/hitam"
+                            tools:text="@tools:sample/lorem/random"
+                            />
+                    </LinearLayout>
+                    <!--View Return from admin division-->
+                </LinearLayout>
+            </ScrollView>
+
+            <FrameLayout
+                android:layout_above="@id/llFooter"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_5sdp"
+                android:background="@drawable/shape_gradient_top_shadow"/>
+
+            <com.github.ybq.android.spinkit.SpinKitView
+                android:id="@+id/spin_kit"
+                style="@style/SpinKitView.Circle"
+                android:layout_centerInParent="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:SpinKit_Color="@color/dark"
+                android:visibility="gone"/>
+
+            <FrameLayout
+                android:id="@+id/bgPopup"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/hitam"
+                android:alpha="0.6"
+                android:clickable="true"
+                android:visibility="gone"/>
+
+        </RelativeLayout>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/bottom_sheet"
+            android:layout_below="@+id/titlePopup"
+            android:layout_height="@dimen/_400sdp"
+            android:layout_width="match_parent"
+            app:cardCornerRadius="@dimen/_10sdp"
+            app:behavior_hideable="true"
+            app:behavior_peekHeight="0dp"
+            app:behavior_skipCollapsed="true"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:background="@color/quantum_orange"/>
+                <include
+                    android:id="@+id/popup"
+                    layout="@layout/complaint_done_detail_popup"/>
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

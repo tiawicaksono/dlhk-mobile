@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:gravity="center"
+    tools:context=".ui.app.MaintenanceActivity">
+    <ImageView
+        android:layout_width="@dimen/_200sdp"
+        android:layout_height="@dimen/_200sdp"
+        android:src="@drawable/img_maintenance"/>
+    <dlhk.go.idn.helpers.SemiBoldText
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="@dimen/text_normal"
+        android:textColor="@color/dark"
+        android:text="@string/title_maintenance"/>
+
+    <dlhk.go.idn.helpers.RegularText
+        android:id="@+id/message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/mar_medium"
+        android:gravity="center"
+        android:textSize="@dimen/text_normal"
+        android:text="@string/message_maintenance"/>
+
+</LinearLayout>

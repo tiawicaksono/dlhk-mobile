@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_login"
+    tools:context=".ui.app.MainActivity">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/header_image"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/header_image_login"/>
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_below="@+id/header_image"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginEnd="@dimen/mar_very_small"
+                android:layout_marginTop="-50dp"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/logo_kab_sidoarjo"/>
+
+            <dlhk.go.idn.helpers.BoldText
+                android:id="@+id/title"
+                android:layout_below="@+id/logo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/dark"
+                android:textSize="@dimen/text_normal"
+                android:text="@string/dinas_lingkungan_hidup_dan_kebersihan_sidoarjo"/>
+
+            <dlhk.go.idn.helpers.RegularText
+                android:id="@+id/subTitle"
+                android:layout_below="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_normal"
+                android:text="@string/moto_dlhk_sidoarjo"/>
+
+
+            <LinearLayout
+                android:layout_below="@+id/subTitle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/mar_super_large"
+                android:padding="@dimen/pad_medium"
+                android:orientation="vertical">
+
+                <FrameLayout
+                    android:id="@+id/flLoginGoogle"
+                    android:layout_below="@+id/subTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <include layout="@layout/button_login_google"/>
+                </FrameLayout>
+
+                <dlhk.go.idn.helpers.MediumText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_standard"
+                    android:layout_marginBottom="@dimen/mar_standard"
+                    android:layout_gravity="center"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_standard"
+                    android:text="@string/label_or"/>
+
+                <dlhk.go.idn.helpers.SemiBoldText
+                    android:id="@+id/btnLoginEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:padding="@dimen/pad_very_small"
+                    android:textColor="@color/dark"
+                    android:textSize="@dimen/text_standard"
+                    android:text="@string/label_login_with_email"/>
+
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+    <include layout="@layout/loading"/>
+    <CheckBox
+        android:id="@+id/cb_privacy_police"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/mar_standard"
+        android:layout_alignParentBottom="true"
+        android:checked="true"
+        android:textColor="@color/dark"
+        android:text="@string/bt_privacy_police"/>
+</RelativeLayout>

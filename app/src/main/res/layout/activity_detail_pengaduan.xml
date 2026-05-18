@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable name="activity" type="dlhk.go.idn.ui.complaint.ComplaintDetailActivity"/>
+    </data>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/white"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_200sdp">
+                        <ImageView
+                            android:id="@+id/imageView"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_200sdp"
+                            android:onClick="@{() -> activity.openMedia()}"
+                            tools:src="@tools:sample/backgrounds/scenic"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:paddingBottom="@dimen/pad_medium"
+                            android:paddingStart="@dimen/pad_medium"
+                            android:paddingEnd="@dimen/pad_medium"
+                            android:orientation="vertical">
+                            <dlhk.go.idn.helpers.MediumText
+                                android:id="@+id/status"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:background="@drawable/bg_status_progress"
+                                android:paddingStart="@dimen/pad_medium"
+                                android:paddingEnd="@dimen/pad_medium"
+                                android:paddingTop="@dimen/pad_very_small"
+                                android:paddingBottom="@dimen/pad_very_small"
+                                android:fontFamily="@font/dmsans_bold"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/text_med_small"
+                                tools:text="Dilaporkan"/>
+
+                            <dlhk.go.idn.helpers.MediumText
+                                android:id="@+id/tv_deadline"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/mar_small"
+                                android:fontFamily="@font/dmsans_medium"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/text_standard"
+                                tools:text="Target Selesai Rabu, 21 April"/>
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/container_notification"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/pad_med_large"
+                        android:background="@color/grey_light_500"
+                        android:visibility="gone">
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/lbl_decline_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textSize="@dimen/text_med_small"
+                            android:textColor="@color/dark_300"
+                            android:text="@string/title_decline_reasons"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/tv_notif_desc"
+                            android:layout_below="@id/lbl_decline_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_medium"
+                            android:drawableStart="@drawable/ic_bullet"
+                            android:drawablePadding="@dimen/pad_small"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/dark_900"
+                            tools:text="Pengaduan telah diteruskan ke divisi terkait."/>
+                    </RelativeLayout>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tv_description"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_extra_large"
+                        android:layout_marginBottom="@dimen/mar_extra_large"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark_900"
+                        tools:text="Banjir setinggi lutut. Tidak ada kapal karet untuk mengungsi."/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/lbl_location"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/dark_300"
+                        android:text="@string/lokasi"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tv_location"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_medium"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark_900"
+                        tools:text="Jl. Raya Ngaresrejo, Ngares, Keboharan, Kec. Sukodono, Kabupaten Sidoarjo, Jawa Timur 61258"/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/lbl_reporter_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_med_extra_large"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/dark_300"
+                        android:text="@string/lbl_reporting_name"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tv_reporter_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_medium"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark_900"
+                        tools:text="Farah Hesti"/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/lbl_phone_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_med_extra_large"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/dark_300"
+                        android:text="@string/no_telepon"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tv_phone_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_medium"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark_900"
+                        tools:text="081234567xxx"/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/lbl_report_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_med_extra_large"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/dark_300"
+                        android:text="@string/lbl_reported_on"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tv_report_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_medium"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark_900"
+                        tools:text="Rabu, 21 April 2019 16:43"/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/lbl_ticket_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_med_extra_large"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/dark_300"
+                        android:text="@string/lbl_ticket_number"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/tv_ticket_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/_100sdp"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:fontFamily="@font/dmsans_medium"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/dark_900"
+                        tools:text="DLHK1000123"/>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <FrameLayout
+                android:layout_above="@id/container_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_5sdp"
+                android:background="@drawable/shape_gradient_top_shadow"/>
+
+            <RelativeLayout
+                android:id="@+id/container_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:background="@color/white">
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/bt_see_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_primary"
+                    android:layout_margin="@dimen/mar_medium"
+                    app:cardBackgroundColor="@color/button_primary"
+                    app:cardCornerRadius="@dimen/corner_medium">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/white"
+                        android:text="@string/bt_see_repair_result"/>
+                </androidx.cardview.widget.CardView>
+            </RelativeLayout>
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"/>
+
+        </RelativeLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

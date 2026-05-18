@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable name="activity" type="dlhk.go.idn.component.LoginEmail"/>
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#C3000105">
+        <androidx.cardview.widget.CardView
+            android:id="@+id/container_picker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            app:cardCornerRadius="@dimen/_5sdp"
+            app:cardBackgroundColor="@color/quantum_orange">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:padding="@dimen/pad_medium"
+                    android:background="@color/white"
+                    android:orientation="vertical">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <ImageButton
+                            android:id="@+id/close"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_alignParentEnd="true"
+                            android:background="?android:attr/actionBarItemBackground"
+                            android:src="@drawable/ic_close"/>
+                        <TextView
+                            android:id="@+id/tvTitle"
+                            android:layout_toStartOf="@id/close"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:textColor="@color/dark"
+                            android:textSize="@dimen/_14sdp"
+                            android:text="@string/label_login_with_email"
+                            />
+                    </RelativeLayout>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_super_large"
+                        android:textColor="@color/dark"
+                        android:textSize="@dimen/text_standard"
+                        android:text="@string/label_email"/>
+
+                    <EditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edit_text"
+                        android:layout_marginTop="@dimen/mar_small"
+                        android:paddingStart="@dimen/pad_standard"
+                        android:paddingEnd="@dimen/pad_standard"
+                        android:background="@drawable/edit_text_with_highlight"
+                        android:singleLine="true"
+                        android:textSize="@dimen/text_standard"
+                        android:hint="@string/hint_entry_email"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/mar_medium"
+                        android:textColor="@color/dark"
+                        android:textSize="@dimen/text_standard"
+                        android:text="@string/sandi"/>
+
+                    <EditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edit_text"
+                        android:layout_marginTop="@dimen/mar_small"
+                        android:paddingStart="@dimen/pad_standard"
+                        android:paddingEnd="@dimen/pad_standard"
+                        android:background="@drawable/edit_text_with_highlight"
+                        android:inputType="textPassword"
+                        android:singleLine="true"
+                        android:textSize="@dimen/text_standard"
+                        android:hint="@string/hint_entry_password"/>
+
+                    <dlhk.go.idn.helpers.RegularText
+                        android:id="@+id/buttonForgotPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="@dimen/mar_very_small"
+                        android:layout_marginBottom="@dimen/mar_very_small"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:padding="@dimen/pad_very_small"
+                        android:text="@string/label_forgot_password"
+                        android:textColor="@color/dark"
+                        android:textSize="@dimen/text_standard"
+                        android:enabled="false"
+                        android:clickable="false"
+                        android:visibility="invisible"/>
+
+                    <Button
+                        android:id="@+id/buttonLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_primary"
+                        android:background="@drawable/button_primary_effect"
+                        android:textAllCaps="false"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/white"
+                        android:text="@string/masuk"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/buttonRegistration"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="@dimen/mar_very_small"
+                        android:layout_marginBottom="@dimen/mar_very_small"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:padding="@dimen/pad_very_small"
+                        android:gravity="center"
+                        android:text="@string/title_register"
+                        android:textColor="@color/dark"
+                        android:textSize="@dimen/text_standard" />
+                </LinearLayout>
+                <include layout="@layout/loading"/>
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+    </RelativeLayout>
+</layout>

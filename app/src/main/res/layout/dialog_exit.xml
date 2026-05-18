@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="context"
+            type="dlhk.go.idn.ui.app.component.ActionExitDialogFragment" />
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_exit_dialog"
+        tools:context=".ui.home.HomeFragment">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/pad_med_large">
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/dmsans_bold"
+                android:gravity="center"
+                android:text="@string/dialog_title_exit"
+                android:textColor="@color/dark_900"
+                android:textSize="@dimen/text_large"
+                app:layout_constraintBottom_toTopOf="@+id/tv_sub_title"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_sub_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_med_large"
+                android:fontFamily="@font/dmsans_regular"
+                android:gravity="center"
+                android:text="@string/dialog_message_exit"
+                android:textColor="@color/dark_500"
+                android:textSize="@dimen/text_normal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_title" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/bt_cancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:foreground="?selectableItemBackground"
+                android:onClick="@{()-> context.cancelClick()}"
+                app:cardBackgroundColor="@color/grey_light_900"
+                app:cardCornerRadius="@dimen/corner_medium"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/bt_exit"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_sub_title">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:gravity="center"
+                    android:paddingTop="@dimen/pad_standard"
+                    android:paddingBottom="@dimen/pad_standard"
+                    android:text="@string/button_cancel"
+                    android:textColor="@color/dark_300"
+                    android:textSize="@dimen/text_medium" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/bt_exit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginBottom="8dp"
+                android:foreground="?selectableItemBackground"
+                android:onClick="@{()-> context.exitClick()}"
+                app:cardBackgroundColor="@color/button_primary"
+                app:cardCornerRadius="@dimen/corner_medium"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/bt_cancel"
+                app:layout_constraintTop_toBottomOf="@+id/tv_sub_title">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:gravity="center"
+                    android:paddingTop="@dimen/pad_standard"
+                    android:paddingBottom="@dimen/pad_standard"
+                    android:text="@string/dialog_button_exit"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_medium" />
+            </androidx.cardview.widget.CardView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

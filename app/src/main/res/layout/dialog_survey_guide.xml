@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="context"
+            type="dlhk.go.idn.ui.app.component.ActionExitDialogFragment" />
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/transparent"
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/transparent">
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="@dimen/corner_standard"
+                app:cardElevation="0dp">
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/pad_large"
+                    android:paddingStart="@dimen/pad_medium"
+                    android:paddingEnd="@dimen/pad_medium">
+
+                    <TextView
+                        android:id="@+id/tv_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/dmsans_medium"
+                        android:textSize="@dimen/text_large"
+                        android:textColor="@color/quantum_black_100"
+                        android:text="@string/charging_instructions"/>
+
+
+                    <TextView
+                        android:id="@+id/bt_close"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/button_red"
+                        android:text="Tutup"
+                        android:drawablePadding="3dp"
+                        app:drawableEndCompat="@drawable/ic_close_small" />
+
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:id="@+id/container_body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="45dp"
+                android:paddingTop="@dimen/pad_med_large2"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:background="@color/white"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="1."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/mar_small"
+                        android:lineSpacingExtra="@dimen/_2sdp"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="@string/step_fill_survey_1"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_small"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="2."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/mar_small"
+                        android:lineSpacingExtra="@dimen/_2sdp"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="@string/step_fill_survey_2"/>
+                </LinearLayout>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_large"
+                    android:layout_marginBottom="@dimen/mar_large"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    app:cardCornerRadius="@dimen/corner_standard"
+                    app:cardBackgroundColor="#F1F2F3"
+                    app:cardElevation="0dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/mar_standard"
+                        android:lineSpacingExtra="@dimen/_2sdp"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_med_small"
+                        android:textColor="@color/dark_500"
+                        android:text="@string/survey_law"/>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+        </RelativeLayout>
+
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

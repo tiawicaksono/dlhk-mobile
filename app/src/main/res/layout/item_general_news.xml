@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/mar_standard"
+        android:orientation="horizontal">
+        <Space
+            android:id="@+id/space_start"
+            android:layout_width="@dimen/mar_very_small"
+            android:layout_height="@dimen/mar_very_small"/>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/item"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/space_start"
+            android:layout_toStartOf="@id/space_end"
+            android:layout_marginBottom="@dimen/mar_small"
+            app:cardElevation="@dimen/_5sdp"
+            app:cardCornerRadius="@dimen/corner_medium"
+            android:foreground="?android:attr/selectableItemBackground">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/image"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_120sdp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/logo"
+                    tools:src="@tools:sample/backgrounds/scenic"/>
+
+                <dlhk.go.idn.helpers.BoldText
+                    android:id="@+id/tv_topic"
+                    android:layout_below="@+id/image"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_standard"
+                    android:paddingStart="@dimen/pad_standard"
+                    android:paddingEnd="@dimen/pad_standard"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:textColor="@color/dark_900"
+                    android:textSize="@dimen/text_standard"
+                    tools:text="Darurat kali brantas"/>
+
+                <dlhk.go.idn.helpers.RegularText
+                    android:id="@+id/tv_description"
+                    android:layout_below="@+id/tv_topic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_extra_small"
+                    android:paddingStart="@dimen/pad_standard"
+                    android:paddingEnd="@dimen/pad_standard"
+                    android:layout_marginBottom="@dimen/mar_standard"
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/dark_300"
+                    android:maxLines="2"
+                    tools:text="Kondisi sungai brantas sekarang amat menghawatirkan, "/>
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+        <Space
+            android:id="@+id/space_end"
+            android:layout_width="@dimen/mar_small"
+            android:layout_height="@dimen/mar_small"
+            android:layout_alignParentEnd="true"/>
+
+    </RelativeLayout>
+
+</layout>

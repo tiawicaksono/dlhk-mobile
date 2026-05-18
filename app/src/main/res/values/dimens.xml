@@ -1,0 +1,52 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="bottom_navigation">56dp</dimen>
+    <dimen name="bottom_navigation_mar_bottom">57dp</dimen>
+    <dimen name="app_bar">56dp</dimen>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="nav_header_vertical_spacing">8dp</dimen>
+    <dimen name="nav_header_height">200dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="edit_text">55dp</dimen>
+    <dimen name="edit_text_normal">42dp</dimen>
+    <dimen name="corner_standard">5dp</dimen>
+    <dimen name="corner_medium">10dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="button_primary">55dp</dimen>
+
+    <dimen name="mar_extra_small">5dp</dimen>
+    <dimen name="mar_very_small">8dp</dimen>
+    <dimen name="mar_small">10dp</dimen>
+    <dimen name="mar_standard">12dp</dimen>
+    <dimen name="mar_medium">16dp</dimen>
+    <dimen name="mar_large">18dp</dimen>
+    <dimen name="mar_med_large">20dp</dimen>
+    <dimen name="mar_med_large_2">22dp</dimen>
+    <dimen name="mar_extra_large">24dp</dimen>
+    <dimen name="mar_med_extra_large">32dp</dimen>
+    <dimen name="mar_super_large">34dp</dimen>
+    <dimen name="mar_super_large2">40dp</dimen>
+    <dimen name="mar_super_large3">45dp</dimen>
+
+    <dimen name="pad_extra_small">5dp</dimen>
+    <dimen name="pad_med_extra_small">7dp</dimen>
+    <dimen name="pad_very_small">8dp</dimen>
+    <dimen name="pad_small">10dp</dimen>
+    <dimen name="pad_standard">12dp</dimen>
+    <dimen name="pad_medium">16dp</dimen>
+    <dimen name="pad_large">18dp</dimen>
+    <dimen name="pad_med_large">20dp</dimen>
+    <dimen name="pad_med_large2">27dp</dimen>
+
+    <dimen name="text_very_small">10sp</dimen>
+    <dimen name="text_small">12sp</dimen>
+    <dimen name="text_med_small">13sp</dimen>
+    <dimen name="text_standard">14sp</dimen>
+    <dimen name="text_normal">16sp</dimen>
+    <dimen name="text_medium">18sp</dimen>
+    <dimen name="text_large">20sp</dimen>
+    <dimen name="text_extra_large">22sp</dimen>
+    <dimen name="text_super_large">24sp</dimen>
+    <dimen name="general_home_menu_width">62dp</dimen>
+</resources>

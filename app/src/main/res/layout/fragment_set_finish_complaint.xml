@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="false"
+    xmlns:tools="http://schemas.android.com/tools">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_7sdp"
+            android:background="@drawable/shape_gradient_top_shadow"/>
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            android:layout_below="@id/divider">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <RelativeLayout
+                    android:id="@+id/header"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_45sdp"
+                    android:clickable="false"
+                    >
+
+                    <ImageButton
+                        android:id="@+id/close"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/mar_standard"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:src="@drawable/ic_close"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/title"
+                        android:layout_toStartOf="@id/close"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/mar_standard"
+                        android:layout_marginStart="@dimen/mar_standard"
+                        android:layout_centerVertical="true"
+                        android:gravity="start|center"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/hitam"
+                        android:text="@string/title_finish_process"/>
+                </RelativeLayout>
+
+                <View
+                    android:id="@+id/dividerHeader"
+                    android:layout_below="@id/header"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_1sdp"
+                    android:background="@color/line"/>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/buttonSubmit"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_primary"
+                    android:layout_margin="@dimen/mar_standard"
+                    android:layout_alignParentBottom="true"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardBackgroundColor="@color/quantum_lightblue"
+                    android:foreground="?android:attr/selectableItemBackground">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_primary"
+                        android:gravity="center"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/white"
+                        android:text="@string/button_submit" />
+                </androidx.cardview.widget.CardView>
+
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@id/dividerHeader"
+                    android:layout_above="@id/buttonSubmit">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <dlhk.go.idn.helpers.MediumText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/mar_standard"
+                            android:paddingStart="@dimen/pad_standard"
+                            android:paddingEnd="@dimen/pad_standard"
+                            android:textColor="@color/dark"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/label_choose_end_date"/>
+
+                        <RelativeLayout
+                            android:id="@+id/rlDate"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/button_primary"
+                            android:paddingStart="@dimen/pad_standard"
+                            android:paddingEnd="@dimen/pad_standard"
+                            android:background="?android:attr/selectableItemBackground">
+                            <ImageView
+                                android:id="@+id/iconDate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:src="@drawable/ic_date_range"/>
+
+                            <dlhk.go.idn.helpers.RegularText
+                                android:id="@+id/tvDate"
+                                android:layout_toEndOf="@id/iconDate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingStart="@dimen/pad_standard"
+                                android:paddingEnd="@dimen/pad_standard"
+                                android:layout_centerVertical="true"
+                                android:textColor="@color/quantum_grey900"
+                                android:textSize="@dimen/text_standard"
+                                tools:text="9 November, 2020"/>
+                        </RelativeLayout>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/mar_standard"
+                            android:paddingStart="@dimen/pad_standard"
+                            android:paddingEnd="@dimen/pad_standard"
+                            android:textColor="@color/dark"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/lbl_attachment_finish_work"/>
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_marginStart="@dimen/mar_standard"
+                            android:layout_marginEnd="@dimen/mar_standard"
+                            android:layout_marginTop="@dimen/mar_standard">
+                            <ImageView
+                                android:id="@+id/image"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@drawable/placeholder_img"/>
+
+                            <FrameLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@color/quantum_black_100"
+                                android:alpha="0.4"/>
+
+                            <dlhk.go.idn.helpers.MediumText
+                                android:id="@+id/btChooseImg"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:paddingTop="@dimen/pad_small"
+                                android:paddingBottom="@dimen/pad_small"
+                                android:paddingStart="@dimen/pad_standard"
+                                android:paddingEnd="@dimen/pad_standard"
+                                android:background="@drawable/bg_transparent_border_white"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/text_small"
+                                android:text="@string/pilih_gambar"/>
+
+                        </RelativeLayout>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/mar_standard"
+                            android:paddingStart="@dimen/pad_standard"
+                            android:paddingEnd="@dimen/pad_standard"
+                            android:textColor="@color/dark"
+                            android:textSize="@dimen/text_standard"
+                            android:text="@string/label_add_note"/>
+
+                        <EditText
+                            android:id="@+id/etNote"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/mar_standard"
+                            android:layout_marginEnd="@dimen/mar_standard"
+                            android:padding="@dimen/pad_standard"
+                            android:textSize="@dimen/text_standard"
+                            android:hint="@string/hint_type_something"/>
+                    </LinearLayout>
+                </ScrollView>
+            </RelativeLayout>
+        </FrameLayout>
+    </RelativeLayout>
+
+    <com.github.ybq.android.spinkit.SpinKitView
+        android:id="@+id/spin_kit"
+        style="@style/SpinKitView.Circle"
+        android:layout_centerInParent="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        app:SpinKit_Color="@color/dark"
+        android:visibility="gone"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

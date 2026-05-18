@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ui.app.MainActivity">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior"
+            android:background="@color/white">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/_10sdp"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="@dimen/_150sdp"
+                    android:layout_height="@dimen/_150sdp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/logo_kab_sidoarjo"/>
+                <TextView
+                    android:id="@+id/lblDLHK"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:gravity="center"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:textSize="@dimen/text_normal"
+                    android:textColor="@color/hitam"
+                    android:text="@string/dinas_lingkungan_hidup_dan_kebersihan"/>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/mar_medium"
+                    android:layout_marginEnd="@dimen/mar_medium"
+                    android:layout_marginBottom="@dimen/mar_medium"
+                    android:layout_marginTop="@dimen/mar_large"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_5sdp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/pad_standard"
+                        android:orientation="vertical">
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/lblAddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_medium"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/dark_900"
+                            android:text="@string/lbl_address"/>
+
+                        <TextView
+                            android:id="@+id/tvAlamat"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            tools:text="Jl. Siwalanpandji no.36 Buduran"/>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_marginTop="@dimen/mar_medium"
+                            android:layout_marginBottom="@dimen/mar_medium"
+                            android:background="@color/line"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/lblEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_medium"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/dark_900"
+                            android:text="@string/label_email"/>
+
+                        <TextView
+                            android:id="@+id/etEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            tools:text="dkp.sidoarjokab@gmail.com"/>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_marginTop="@dimen/mar_medium"
+                            android:layout_marginBottom="@dimen/mar_medium"
+                            android:background="@color/line"/>
+
+                        <dlhk.go.idn.helpers.MediumText
+                            android:id="@+id/lblTelp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_medium"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/dark_900"
+                            android:text="@string/lbl_telepon"/>
+
+                        <TextView
+                            android:id="@+id/tvTelepon"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textSize="@dimen/text_standard"
+                            android:textColor="@color/hitam"
+                            tools:text="(031) 8963184"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <include layout="@layout/progress_bar"/>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

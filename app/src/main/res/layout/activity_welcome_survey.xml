@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </com.google.android.material.appbar.AppBarLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/pad_large"
+            app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior"
+            tools:context=".ui.survey.WelcomeSurveyActivity">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:cardCornerRadius="@dimen/corner_standard"
+                app:cardBackgroundColor="#F1F2F3"
+                app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/mar_standard"
+                    android:lineSpacingExtra="@dimen/_2sdp"
+                    android:fontFamily="@font/dmsans_regular"
+                    android:textSize="@dimen/text_med_small"
+                    android:textColor="@color/dark_500"
+                    android:text="@string/survey_law"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/mar_medium"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:textSize="@dimen/text_large"
+                    android:textColor="@color/quantum_black_100"
+                    android:text="@string/charging_instructions"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/pad_small"
+                    android:paddingEnd="0dp"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="1."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/mar_small"
+                        android:lineSpacingExtra="@dimen/_2sdp"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="@string/step_fill_survey_1"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_small"
+                    android:paddingStart="@dimen/pad_small"
+                    android:paddingEnd="0dp"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="2."/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/mar_small"
+                        android:lineSpacingExtra="@dimen/_2sdp"
+                        android:fontFamily="@font/dmsans_regular"
+                        android:textSize="@dimen/text_normal"
+                        android:textColor="@color/dark_500"
+                        android:text="@string/step_fill_survey_2"/>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_super_large3"
+                    android:layout_marginBottom="@dimen/mar_super_large"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:textSize="@dimen/text_large"
+                    android:textColor="@color/quantum_black_100"
+                    android:text="@string/apakah_anda_bersedia_mengisi_survey_ini"/>
+
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btn_yes"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    app:cardBackgroundColor="@color/button_primary"
+                    app:cardCornerRadius="@dimen/corner_medium">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/white"
+                        android:text="Ya, saya bersedia."/>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/container_choose_survey"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@color/white">
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btn_survey_apps"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    app:cardBackgroundColor="@color/button_primary"
+                    app:cardCornerRadius="@dimen/corner_medium">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/white"
+                        android:text="@string/survei_aplikasi_e_link"/>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btn_survey_skm"
+                    android:layout_width="match_parent"
+                    android:layout_height="51dp"
+                    android:layout_marginTop="@dimen/mar_medium"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    app:cardBackgroundColor="@color/button_primary"
+                    app:cardCornerRadius="@dimen/corner_medium">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/dmsans_bold"
+                        android:textSize="@dimen/text_medium"
+                        android:textColor="@color/white"
+                        android:text="@string/surve_skm_dlhk"/>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

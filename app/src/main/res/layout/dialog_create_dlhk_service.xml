@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="context"
+            type="dlhk.go.idn.helpers.InfoDialogFragment" />
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_exit_dialog"
+        tools:context=".ui.home.HomeFragment">
+
+        <LinearLayout
+            android:id="@+id/container_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/pad_medium"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tv_title_dialog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginTop="@dimen/mar_standard"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:text="@string/title_dialog_tambahkan_layanan"
+                    android:textColor="@color/quantum_black_100"
+                    android:textSize="@dimen/text_medium" />
+                <ImageView
+                    android:id="@+id/bt_close"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_close"/>
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:fontFamily="@font/dmsans_medium"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/quantum_black_100"
+                android:text="@string/label_service_name"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_very_small"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:cardCornerRadius="@dimen/corner_standard"
+                app:strokeColor="@color/colorPrimary"
+                app:strokeWidth="1dp"
+                app:cardElevation="0dp">
+                <EditText
+                    android:id="@+id/et_service_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/pad_standard"
+                    android:background="@color/transparent"
+                    android:fontFamily="@font/dmsans_regular"
+                    android:textSize="@dimen/text_normal"
+                    android:hint="@string/hint_masukkan_nama_layanan"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:fontFamily="@font/dmsans_medium"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/quantum_black_100"
+                android:text="@string/label_link_service"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_very_small"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:cardCornerRadius="@dimen/corner_standard"
+                app:strokeColor="@color/colorPrimary"
+                app:strokeWidth="1dp"
+                app:cardElevation="0dp">
+                <EditText
+                    android:id="@+id/et_service_link"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/pad_standard"
+                    android:background="@color/transparent"
+                    android:fontFamily="@font/dmsans_regular"
+                    android:textSize="@dimen/text_normal"
+                    android:hint="@string/hint_masukkan_link_layanan"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/bt_save"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_primary"
+                android:layout_marginTop="@dimen/mar_med_large"
+                android:theme="@style/Theme.MaterialComponents.Light"
+                app:cardCornerRadius="@dimen/corner_standard"
+                app:cardBackgroundColor="@color/button_primary">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="@dimen/pad_standard"
+                    android:gravity="center"
+                    android:background="@color/transparent"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_normal"
+                    android:text="@string/button_save"/>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

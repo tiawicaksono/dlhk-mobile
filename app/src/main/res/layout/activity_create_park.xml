@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ui.park.ParkListActivity">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="80dp"
+            android:orientation="vertical">
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="@string/lbl_park_name"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <EditText
+                android:id="@+id/et_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:hint="@string/hint_enter_park_name"
+                android:textSize="@dimen/text_standard"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="Lokasi"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <EditText
+                android:id="@+id/et_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:hint="Masukkan lokasi"
+                android:textSize="@dimen/text_standard"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="Tipe"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <Spinner
+                android:id="@+id/sp_type"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:textSize="@dimen/text_standard"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="Luas (m2)"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <EditText
+                android:id="@+id/et_large"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:inputType="phone"
+                android:hint="Contoh: 5000"
+                android:textSize="@dimen/text_standard"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:text="Wilayah"
+                android:textColor="@color/hitam"
+                android:textSize="@dimen/text_standard" />
+
+            <EditText
+                android:id="@+id/et_region"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:hint="Masukkan wilayah"
+                android:textSize="@dimen/text_standard"/>
+
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/bt_create"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginStart="@dimen/mar_medium"
+            android:layout_marginEnd="@dimen/mar_medium"
+            android:layout_marginBottom="@dimen/mar_medium"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            app:cardCornerRadius="@dimen/corner_medium"
+            app:cardBackgroundColor="@color/button_primary"
+            app:cardElevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/dmsans_bold"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/white"
+                android:text="@string/button_save"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

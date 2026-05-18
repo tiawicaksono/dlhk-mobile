@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:foreground="?android:selectableItemBackground">
+        <LinearLayout
+            android:id="@+id/item"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFF8E5"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_medium"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium">
+                <ImageView
+                    android:id="@+id/icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_marker_normal"/>
+
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_toEndOf="@id/icon"
+                    android:layout_toStartOf="@id/tv_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:paddingStart="@dimen/pad_small"
+                    android:paddingEnd="@dimen/pad_small"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:textSize="@dimen/text_normal"
+                    android:textColor="@color/dark_900"
+                    tools:text="Selesai, pak...bu..."/>
+
+                <TextView
+                    android:id="@+id/tv_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:paddingStart="@dimen/pad_small"
+                    android:paddingEnd="@dimen/pad_small"
+                    android:fontFamily="@font/dmsans_regular"
+                    android:textSize="@dimen/text_small"
+                    android:textColor="@color/dark_300"
+                    tools:text="beberapa detik lalu"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tv_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/pad_medium"
+                android:fontFamily="@font/dmsans_regular"
+                android:textSize="@dimen/text_med_small"
+                android:textColor="@color/dark_500"
+                tools:text="Pengerjaan dari pengaduan nomor DLHK1000123 telah selesai dikerjakan. Terima kasih atas kerjasamanya."/>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:background="#F3B81A"/>
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+</layout>

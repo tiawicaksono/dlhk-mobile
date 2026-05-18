@@ -1,0 +1,107 @@
+{
+  "project_info": {
+    "project_number": "272515592768",
+    "firebase_url": "https://dlhk-care.firebaseio.com",
+    "project_id": "dlhk-care",
+    "storage_bucket": "dlhk-care.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272515592768:android:1de14c4cd6c2de17efa5a5",
+        "android_client_info": {
+          "package_name": "dlhk.go.id"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "272515592768-cedeu3j34tm42jbl6v5l783hj4dq2tig.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dlhk.go.id",
+            "certificate_hash": "f8f6e6c28cb95806ddfc61af5fc814342e2254db"
+          }
+        },
+        {
+          "client_id": "272515592768-hcg9h8fefqlisqps9f5vttr4gr118te7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dlhk.go.id",
+            "certificate_hash": "06e82eeea19716662e3bc47903dc5bc6b1920bef"
+          }
+        },
+        {
+          "client_id": "272515592768-j3207kafnld2gsp9uerkqpe65gmo6csq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dlhk.go.id",
+            "certificate_hash": "d0b18226ee58dc2ca3748e9ae99d672346a32efa"
+          }
+        },
+        {
+          "client_id": "272515592768-p0erepolkbm9foflq4rj9lsicrqmkmr5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dlhk.go.id",
+            "certificate_hash": "a46bf6f71ed8fdd897e0e91fb4e64df95767eefb"
+          }
+        },
+        {
+          "client_id": "272515592768-h184lkjpdst2o55ueenv3smvchl4n4p6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo0Uu19mGNETx-viY_-dB31QtB09CHV8Y"
+        },
+        {
+          "current_key": "AIzaSyDIZ1b760lVPBiHIjJAivDPN6eGbqkqlmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "272515592768-h184lkjpdst2o55ueenv3smvchl4n4p6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272515592768:android:1b485aa9adeeaff4efa5a5",
+        "android_client_info": {
+          "package_name": "dlhk.go.idn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "272515592768-h184lkjpdst2o55ueenv3smvchl4n4p6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo0Uu19mGNETx-viY_-dB31QtB09CHV8Y"
+        },
+        {
+          "current_key": "AIzaSyDIZ1b760lVPBiHIjJAivDPN6eGbqkqlmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "272515592768-h184lkjpdst2o55ueenv3smvchl4n4p6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

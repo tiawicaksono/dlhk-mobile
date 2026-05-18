@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/transparent">
+
+        <RelativeLayout
+            android:id="@+id/rlBody"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_400sdp"
+            android:layout_alignParentBottom="true"
+            android:background="@color/white">
+
+            <dlhk.go.idn.helpers.MediumText
+                android:id="@+id/popupTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingTop="@dimen/pad_standard"
+                android:paddingBottom="@dimen/pad_standard"
+                android:layout_centerHorizontal="true"
+                android:textSize="@dimen/text_standard"
+                android:textColor="@color/hitam"
+                android:text="@string/lbl_working_details"/>
+
+            <View
+                android:id="@+id/dividerTitle"
+                android:layout_below="@id/popupTitle"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:background="@color/line" />
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_below="@id/dividerTitle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/popupLblDoneBy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingTop="@dimen/pad_standard"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        android:text="@string/lbl_done_by"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/popupDoneBy"
+                        android:layout_below="@id/popupLblDoneBy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/hitam"
+                        tools:text="Divisi : PJU , Koordinator : Budi Karya"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/popupLblDeadline"
+                        android:layout_below="@id/popupDoneBy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingTop="@dimen/pad_standard"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        android:text="@string/lbl_done_date"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/popupDoneDate"
+                        android:layout_below="@id/popupLblDeadline"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/hitam"
+                        tools:text="Minggi, 6 Desember 2020"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/lblProof"
+                        android:layout_below="@id/popupDoneDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingTop="@dimen/pad_standard"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        android:text="@string/lbl_picture_after_done"/>
+
+                    <RelativeLayout
+                        android:id="@+id/rlProof"
+                        android:layout_below="@id/lblProof"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <ImageView
+                            android:id="@+id/proofImage"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_marginStart="@dimen/mar_medium"
+                            android:layout_marginEnd="@dimen/mar_medium"
+                            android:layout_marginBottom="@dimen/mar_standard"
+                            android:background="@color/quantum_grey"
+                            tools:src="@tools:sample/backgrounds/scenic"/>
+                        <dlhk.go.idn.helpers.RegularText
+                            android:id="@+id/msgNoProofImage"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:textColor="@color/white"
+                            android:text="@string/msg_no_image"/>
+                    </RelativeLayout>
+
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/popupLblNote"
+                        android:layout_below="@id/rlProof"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingTop="@dimen/pad_standard"
+                        android:paddingBottom="@dimen/pad_standard"
+                        android:textSize="@dimen/text_standard"
+                        android:text="@string/lbl_note"/>
+
+                    <dlhk.go.idn.helpers.MediumText
+                        android:id="@+id/popupDoneNote"
+                        android:layout_below="@id/popupLblNote"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/pad_medium"
+                        android:paddingEnd="@dimen/pad_medium"
+                        android:paddingBottom="@dimen/pad_medium"
+                        android:textSize="@dimen/text_standard"
+                        android:textColor="@color/hitam"
+                        tools:text="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."/>
+
+                </RelativeLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <com.github.ybq.android.spinkit.SpinKitView
+                android:id="@+id/spin_kit"
+                style="@style/SpinKitView.Circle"
+                android:layout_centerInParent="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:SpinKit_Color="@color/dark"
+                android:visibility="gone"/>
+        </RelativeLayout>
+
+        <FrameLayout
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_5sdp"
+            android:layout_above="@+id/rlBody"
+            android:background="@drawable/shape_gradient_top_shadow"/>
+
+    </RelativeLayout>
+</layout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginBottom="@dimen/mar_very_small"
+        android:foreground="?android:attr/selectableItemBackground"
+        app:cardCornerRadius="@dimen/corner_medium">
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            tools:src="@tools:sample/backgrounds/scenic"/>
+        
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/overlay"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/pad_med_large"
+            android:gravity="center|start"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="2"
+                android:fontFamily="@font/dmsans_bold"
+                android:textSize="@dimen/text_large"
+                android:textColor="@color/white"
+                tools:text="Banjir setinggi lutut. Tidak ada kapal kar..."/>
+
+            <TextView
+                android:id="@+id/tv_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:maxLines="1"
+                android:fontFamily="@font/dmsans_regular"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/white"
+                tools:text="Jl. Raya Ngaresrejo, Ngares, Keboharan..."
+                android:drawablePadding="@dimen/pad_extra_small"
+                app:drawableStartCompat="@drawable/ic_location_small" />
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_extra_small"
+                android:maxLines="1"
+                android:fontFamily="@font/dmsans_regular"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/white"
+                tools:text="Farah Hesti"
+                android:drawablePadding="@dimen/pad_extra_small"
+                app:drawableStartCompat="@drawable/ic_user_white_small"/>
+
+            <TextView
+                android:id="@+id/tv_date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_extra_small"
+                android:maxLines="1"
+                android:fontFamily="@font/dmsans_regular"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/white"
+                tools:text="Rabu, 21 Apr 2019 16:43"
+                android:drawablePadding="@dimen/pad_extra_small"
+                app:drawableStartCompat="@drawable/ic_calendar_white_small"/>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/status_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_medium"
+                app:cardCornerRadius="50dp"
+                app:cardBackgroundColor="#7B61FF">
+                <TextView
+                    android:id="@+id/tv_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:paddingStart="@dimen/pad_standard"
+                    android:paddingEnd="@dimen/pad_standard"
+                    android:paddingTop="@dimen/pad_extra_small"
+                    android:paddingBottom="@dimen/pad_extra_small"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_med_small"
+                    tools:text="Dilaporkan"/>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</layout>

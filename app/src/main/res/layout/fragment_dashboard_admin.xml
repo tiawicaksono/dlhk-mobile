@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+    <data></data>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/swipeContainer"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ui.dashboard.DashboardFragment">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            android:padding="@dimen/pad_medium">
+
+            <RelativeLayout
+                android:id="@+id/container_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/title_complaint_data"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:textSize="@dimen/text_normal"
+                    android:textColor="@color/dark_900"
+                    android:text="@string/lbl_complaint_data"/>
+
+                <TextView
+                    android:id="@+id/btn_see_all"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:fontFamily="@font/dmsans_medium"
+                    android:textSize="@dimen/text_med_small"
+                    android:textColor="@color/button_primary"
+                    android:text="@string/btn_see_all"/>
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/mar_medium"
+                    android:layout_below="@id/title_complaint_data" >
+                    <include
+                        android:id="@+id/complaint_data"
+                        layout="@layout/complaint_data"/>
+                </FrameLayout>
+            </RelativeLayout>
+
+            <dlhk.go.idn.helpers.RegularText
+                android:id="@+id/titleDashboardComplaint"
+                android:layout_below="@id/container_header"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:fontFamily="@font/dmsans_medium"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/dark_900"
+                android:text="@string/title_new_reported"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDashboard"
+                android:layout_below="@+id/titleDashboardComplaint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/tv_new_complaint_no_result"
+                android:layout_below="@+id/titleDashboardComplaint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_super_large3"
+                android:gravity="center"
+                android:fontFamily="@font/dmsans_regular"
+                android:textColor="@color/dark_300"
+                android:text="@string/msg_no_data"
+                android:visibility="gone"
+                />
+
+            <com.github.ybq.android.spinkit.SpinKitView
+                android:id="@+id/loading"
+                style="@style/SpinKitView.Circle"
+                android:layout_centerInParent="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:SpinKit_Color="@color/dark"
+                android:visibility="gone"/>
+        </RelativeLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+</layout>

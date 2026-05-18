@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data></data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ui.survey.admin.SurveyActivity">
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/pad_medium"
+                    android:orientation="horizontal">
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/tab_result"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:theme="@style/Theme.MaterialComponents.Light"
+                        app:cardCornerRadius="50dp"
+                        app:cardBackgroundColor="@color/button_primary"
+                        app:strokeWidth="@dimen/_1sdp"
+                        app:strokeColor="@color/button_primary">
+                        <TextView
+                            android:id="@+id/lbl_result"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/pad_large"
+                            android:paddingEnd="@dimen/pad_large"
+                            android:paddingTop="@dimen/pad_extra_small"
+                            android:paddingBottom="@dimen/pad_extra_small"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textColor="@color/white"
+                            android:text="Hasil"/>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <Space
+                        android:layout_width="@dimen/_10sdp"
+                        android:layout_height="@dimen/_10sdp"/>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/tab_critics_suggest"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:theme="@style/Theme.MaterialComponents.Light"
+                        app:cardCornerRadius="50dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:strokeWidth="@dimen/_1sdp"
+                        app:strokeColor="@color/button_primary">
+                        <TextView
+                            android:id="@+id/lbl_critics_suggest"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/pad_large"
+                            android:paddingEnd="@dimen/pad_large"
+                            android:paddingTop="@dimen/pad_extra_small"
+                            android:paddingBottom="@dimen/pad_extra_small"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textColor="@color/quantum_black_100"
+                            android:text="Kritik &amp; Saran"/>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <Space
+                        android:layout_width="@dimen/_10sdp"
+                        android:layout_height="@dimen/_10sdp"/>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/tab_question"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:theme="@style/Theme.MaterialComponents.Light"
+                        app:cardCornerRadius="50dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:strokeWidth="@dimen/_1sdp"
+                        app:strokeColor="@color/button_primary"
+                        android:visibility="gone">
+                        <TextView
+                            android:id="@+id/lbl_question"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/pad_large"
+                            android:paddingEnd="@dimen/pad_large"
+                            android:paddingTop="@dimen/pad_extra_small"
+                            android:paddingBottom="@dimen/pad_extra_small"
+                            android:fontFamily="@font/dmsans_regular"
+                            android:textColor="@color/quantum_black_100"
+                            android:text="Pertanyaan"/>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <dlhk.go.idn.component.SwipeLockableViewPager
+                    android:id="@+id/view_pager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+            </LinearLayout>
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

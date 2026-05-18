@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_drawer_home"
+            android:title="@string/dashboard"
+            android:visible="true"/>
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_drawer_home"
+            android:title="@string/home"
+            android:visible="true"/>
+        <item
+            android:id="@+id/nav_division"
+            android:icon="@drawable/ic_drawer_home"
+            android:title="@string/activity"
+            android:visible="true"/>
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_drawer_profile"
+            android:title="@string/nav_profile"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_management_user"
+            android:icon="@drawable/ic_team"
+            android:title="@string/nav_management_user"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_info"
+            android:icon="@drawable/ic_drawer_information"
+            android:title="@string/nav_information"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_highlight"
+            android:icon="@drawable/ic_drawer_information"
+            android:title="@string/nav_highlight_info"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_park"
+            android:icon="@drawable/ic_tnav_park"
+            android:title="@string/nav_park"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@drawable/ic_drawer_gallery"
+            android:title="@string/nav_gallery"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_survey"
+            android:icon="@drawable/ic_drawer_survey"
+            android:title="@string/nav_survey"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_service"
+            android:icon="@drawable/ic_nav_service"
+            android:title="@string/nav_service"
+            android:visible="true"/>
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_drawer_exit"
+            android:title="@string/log_out"
+            android:visible="true"/>
+    </group>
+</menu>

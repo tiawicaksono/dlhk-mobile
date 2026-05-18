@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/swipeContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingTop="@dimen/pad_med_large"
+                android:paddingStart="@dimen/pad_med_large"
+                android:paddingEnd="@dimen/pad_med_large"
+                android:background="@color/white"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/dmsans_bold"
+                    android:textColor="@color/hitam"
+                    android:textSize="@dimen/text_large"
+                    android:text="@string/sub_title_trace" />
+
+                <EditText
+                    android:id="@+id/et_search"
+                    android:layout_below="@id/title"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/edit_text_normal"
+                    android:layout_marginTop="@dimen/mar_med_large"
+                    android:paddingStart="@dimen/pad_medium"
+                    android:paddingEnd="@dimen/pad_medium"
+                    android:drawableStart="@drawable/ic_search_small"
+                    android:drawablePadding="@dimen/pad_standard"
+                    android:background="@drawable/edit_text_with_highlight"
+                    android:fontFamily="@font/dmsans_regular"
+                    android:textSize="@dimen/text_standard"
+                    android:hint="@string/hint_enter_ticket_number"/>
+
+                <TextView
+                    android:id="@+id/tv_no_result"
+                    android:layout_below="@id/et_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="@dimen/mar_super_large2"
+                    android:fontFamily="@font/dmsans_regular"
+                    android:textColor="@color/dark_900"
+                    android:textSize="@dimen/text_normal"
+                    tools:text="TIdak ada pengaduan"
+                    android:visibility="gone"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recycler_view"
+                    android:layout_below="@id/tv_no_result"
+                    android:layout_above="@id/progress_bar_next"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="@dimen/mar_med_large"/>
+
+                <ProgressBar
+                    android:id="@+id/progress_bar_next"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="@dimen/mar_super_large"
+                    android:visibility="gone"/>
+
+            </RelativeLayout>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"/>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

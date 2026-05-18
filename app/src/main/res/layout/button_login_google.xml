@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/buttonGoogle"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/button_primary"
+    android:background="@drawable/button_google_effect">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:paddingStart="@dimen/pad_large"
+        android:paddingEnd="@dimen/pad_large">
+        <ImageView
+            android:id="@+id/icon"
+            android:layout_width="@dimen/icon_size"
+            android:layout_height="@dimen/icon_size"
+            android:layout_marginEnd="@dimen/mar_small"
+            android:src="@drawable/icon_google"
+            android:layout_centerVertical="true"
+            />
+        <dlhk.go.idn.helpers.RegularText
+            android:id="@+id/label"
+            android:layout_toEndOf="@id/icon"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="@color/hitam"
+            android:textSize="@dimen/text_standard"
+            android:text="@string/label_login_with_google"/>
+    </RelativeLayout>
+</FrameLayout>

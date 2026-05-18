@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <LinearLayout
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_toolbar"
+        android:padding="@dimen/pad_med_large"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tv_welcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/mar_med_large_2"
+            android:layout_marginBottom="@dimen/mar_extra_small"
+            android:fontFamily="@font/dmsans_bold"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_super_large"
+            android:text="Hai"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/mar_extra_small"
+            android:fontFamily="@font/dmsans_regular"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_med_small"
+            android:text="Ada yang bisa kami bantu?"/>
+    </LinearLayout>
+
+</layout>

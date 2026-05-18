@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:foreground="?android:attr/selectableItemBackground">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <dlhk.go.idn.helpers.MediumText
+                android:id="@+id/tv_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="@dimen/pad_standard"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/dark"
+                tools:text="romadhon28akbar@gmail.com"/>
+
+            <dlhk.go.idn.helpers.RegularText
+                android:id="@+id/tv_address"
+                android:layout_below="@id/tv_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/pad_medium"
+                android:paddingEnd="@dimen/pad_medium"
+                android:paddingBottom="@dimen/pad_standard"
+                android:textSize="@dimen/text_standard"
+                tools:text="Pengguna Umum"/>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

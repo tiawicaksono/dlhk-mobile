@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="context"
+            type="dlhk.go.idn.ui.park.admin.component.OptionParkDialog" />
+    </data>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_exit_dialog"
+        tools:context=".ui.home.HomeFragment">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/pad_med_large">
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="40dp"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/dmsans_bold"
+                android:textColor="@color/dark_900"
+                android:textSize="@dimen/text_large"
+                app:layout_constraintBottom_toTopOf="@+id/bt_edit"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="Taman Alun Alun" />
+
+            <ImageView
+                android:id="@+id/bt_close"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:src="@drawable/ic_close"
+                app:layout_constraintBottom_toTopOf="@+id/bt_edit"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:onClick="@{() -> context.closeClicked()}"/>
+
+            <TextView
+                android:id="@+id/bt_edit"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_primary"
+                android:layout_marginTop="@dimen/mar_med_large"
+                android:gravity="start|center"
+                android:fontFamily="@font/dmsans_regular"
+                android:text="@string/option_edit"
+                android:textColor="@color/dark"
+                android:textSize="@dimen/text_normal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_title"
+                android:onClick="@{() -> context.editClicked()}"/>
+
+            <TextView
+                android:id="@+id/bt_delete"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_primary"
+                android:gravity="start|center"
+                android:fontFamily="@font/dmsans_regular"
+                android:text="@string/option_delete"
+                android:textColor="@color/button_red"
+                android:textSize="@dimen/text_normal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_edit"
+                android:onClick="@{() -> context.deleteClicked()}"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

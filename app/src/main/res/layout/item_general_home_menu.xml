@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/mar_med_large">
+        <ImageView
+            android:id="@+id/icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:src="@drawable/ic_menu_warta"/>
+
+        <TextView
+            android:id="@+id/label"
+            android:layout_below="@id/icon"
+            android:layout_width="@dimen/general_home_menu_width"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/mar_very_small"
+            android:gravity="center"
+            android:maxLines="2"
+            android:fontFamily="@font/dmsans_regular"
+            android:textSize="@dimen/text_small"
+            android:textColor="@color/dark_500"
+            tools:text="Warta Sidoarjo"/>
+    </RelativeLayout>
+
+</layout>

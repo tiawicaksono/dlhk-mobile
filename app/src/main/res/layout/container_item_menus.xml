@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+
+    </data>
+    <LinearLayout
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/mar_very_small"
+        android:background="@color/white"
+        android:paddingTop="@dimen/pad_med_large"
+        android:paddingStart="@dimen/pad_med_large"
+        android:paddingEnd="@dimen/pad_med_large"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/mar_med_large_2"
+            android:fontFamily="@font/dmsans_bold"
+            android:textColor="@color/dark_900"
+            android:textSize="@dimen/text_medium"
+            android:text="@string/lbl_access_portal"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</layout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable name="activity" type="dlhk.go.idn.ui.app.user.ManagementUserActivity"/>
+    </data>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        tools:context=".ui.app.user.ManagementUserActivity">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/mar_medium"
+                android:layout_marginEnd="@dimen/mar_medium"
+                android:layout_marginTop="@dimen/mar_standard"
+                android:layout_marginBottom="@dimen/mar_standard"
+                app:cardCornerRadius="@dimen/corner_standard"
+                app:cardElevation="@dimen/_5sdp">
+                <RelativeLayout
+                    android:id="@+id/rlSearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <EditText
+                        android:id="@+id/etSearch"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/edit_text"
+                        android:paddingStart="@dimen/pad_standard"
+                        android:paddingEnd="@dimen/pad_standard"
+                        android:background="@color/transparent"
+                        android:textSize="@dimen/text_normal"
+                        android:hint="@string/search"/>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_below="@id/cardSearch"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+            <include
+                android:id="@+id/no_result"
+                layout="@layout/no_result"/>
+
+            <com.github.ybq.android.spinkit.SpinKitView
+                android:id="@+id/spin_kit"
+                style="@style/SpinKitView.Circle"
+                android:layout_centerInParent="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:SpinKit_Color="@color/dark"
+                android:visibility="gone"/>
+        </RelativeLayout>
+
+        <fragment
+            app:behavior_hideable="true"
+            app:behavior_peekHeight="0dp"
+            app:behavior_skipCollapsed="true"
+            android:id="@+id/filter_fragment"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:name="dlhk.go.idn.ui.division.coordinator.SetFinishComplaintFragment" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

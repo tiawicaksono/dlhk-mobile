@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="@dimen/pad_medium"
+            android:orientation="vertical">
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_super_large"
+                android:textColor="@color/dark"
+                android:textSize="@dimen/text_standard"
+                android:text="@string/label_email"/>
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edit_text"
+                android:layout_marginTop="@dimen/mar_small"
+                android:paddingStart="@dimen/pad_standard"
+                android:paddingEnd="@dimen/pad_standard"
+                android:background="@drawable/edit_text_with_highlight"
+                android:singleLine="true"
+                android:textSize="@dimen/text_standard"
+                android:hint="@string/hint_entry_email"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_medium"
+                android:textColor="@color/dark"
+                android:textSize="@dimen/text_standard"
+                android:text="@string/label_full_name"/>
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edit_text"
+                android:layout_marginTop="@dimen/mar_small"
+                android:paddingStart="@dimen/pad_standard"
+                android:paddingEnd="@dimen/pad_standard"
+                android:background="@drawable/edit_text_with_highlight"
+                android:singleLine="true"
+                android:textSize="@dimen/text_standard"
+                android:hint="@string/hint_entry_full_name"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_medium"
+                android:textColor="@color/dark"
+                android:textSize="@dimen/text_standard"
+                android:text="@string/label_no_handphone"/>
+
+            <EditText
+                android:id="@+id/etPhoneNumber"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edit_text"
+                android:layout_marginTop="@dimen/mar_small"
+                android:paddingStart="@dimen/pad_standard"
+                android:paddingEnd="@dimen/pad_standard"
+                android:background="@drawable/edit_text_with_highlight"
+                android:inputType="number"
+                android:singleLine="true"
+                android:textSize="@dimen/text_standard"
+                android:hint="@string/hint_entry_phone_number"/>
+
+            <dlhk.go.idn.helpers.MediumText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/mar_medium"
+                android:textColor="@color/dark"
+                android:textSize="@dimen/text_standard"
+                android:text="@string/label_nik_number"/>
+
+            <EditText
+                android:id="@+id/etNIK"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/edit_text"
+                android:layout_marginTop="@dimen/mar_small"
+                android:paddingStart="@dimen/pad_standard"
+                android:paddingEnd="@dimen/pad_standard"
+                android:background="@drawable/edit_text_with_highlight"
+                android:singleLine="true"
+                android:inputType="number"
+                android:maxLength="16"
+                android:textSize="@dimen/text_standard"
+                android:hint="@string/hint_entry_nik"/>
+
+
+
+            <Button
+                android:id="@+id/buttonRegister"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_primary"
+                android:layout_marginTop="@dimen/mar_large"
+                android:background="@drawable/button_primary_effect"
+                android:textAllCaps="false"
+                android:textSize="@dimen/text_normal"
+                android:textColor="@color/white"
+                android:text="@string/label_buat_akun"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/loading"/>
+</RelativeLayout>
